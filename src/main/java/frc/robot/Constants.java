@@ -50,7 +50,7 @@ public final class Constants {
 		public static class TalonIDs {
 			public static class FX {
 				public static final int Intake_Arm = 24; // Intake arm motor
-				public static final int leader_climb = 23;
+			
 				public static final int follower_climb = 22;  
 				public static final int shooter_belt = 16; // Shooter left
 
@@ -62,12 +62,12 @@ public final class Constants {
 				public static final int shooter_M_left = 18; // Big elevator motor
 				public static final int shooter_M_right = 17; // Small elevator motor
 				public static final int shooter_belt = 16; // Shooter left
-				public static final int shooter_redline = 15; // Shooter left
+		
 				public static final int hoodMotor = 20;
 			}
 
 			public static class Spark {
-				public static final int Intake_Left = 23;
+			
 				public static final int Intake_Right = 22;
 			}
 		}

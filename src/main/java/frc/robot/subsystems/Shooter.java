@@ -15,9 +15,9 @@ public class Shooter {
     VelocityVoltage feedVelocityReq = new VelocityVoltage(0);
 
     // 4 Motor Setup 
-    public final TalonFX shooterIntakeKraken = new TalonFX(34); // Shooter Intake
-    public final TalonFX hopperBeltFalcon = new TalonFX(35);    // Hopper Belt 
-    public final TalonFX shooter_Talon = new TalonFX(16);       // Falcon Leader
+    public final TalonFX shooterIntakeKraken = new TalonFX(343); // Shooter Intake
+    public final TalonFX hopperBeltFalcon = new TalonFX(225);    // Hopper Belt 
+    public final TalonFX shooter_Talon = new TalonFX(700);       // Falcon Leader
     public final TalonFX shooter_Talon_Slave = new TalonFX(999); // Falcon Follower
 
     private double custom_speed = 0.0;
